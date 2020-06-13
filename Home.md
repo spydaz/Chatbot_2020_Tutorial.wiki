@@ -12,6 +12,8 @@ In this model I have created a basic AI Interface with External plugin abilities
 
 ### STAGE 5 - Refactoring Code!: UI Enhancments!
 
+### Stage 6: AI_CONTRACTS to NUGET:
+
 
 
 
