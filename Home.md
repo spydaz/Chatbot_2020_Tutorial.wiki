@@ -17,4 +17,8 @@ In this model I have created a basic AI Interface with External plugin abilities
 
 
 
+# FURTHER WORKS
+Currently THe AI_Contracts Module has been centralized onto NUGET. For this package manage NUGET - SpydazWeb.AI.AICONTRACTS.
+There have been some updates to the AIcontracts module with other internal forms and components ready to use from the scripting model, in the UI /Or Plugins. .... There maybe further comonents designed to fit this tutorial such as plugins and Extensions ; Such as Machine Learning and other NLP functinality.. Prehaps even a Dialog manager module; 
 
+Leroy "SpydazWeb" Dyer
